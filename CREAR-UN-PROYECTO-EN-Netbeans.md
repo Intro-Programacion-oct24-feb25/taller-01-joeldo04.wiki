@@ -12,6 +12,8 @@ Pasos para crear un proyecto en **Netbeans**
 ![image](https://github.com/user-attachments/assets/724c1197-92cf-4a90-9893-97a4a160c26f)
 ## 5. Se mostrara un anuncio en donde podremos cambiar el nombre de nuestro nuevo proyecto
 ![image](https://github.com/user-attachments/assets/4d88e2df-704f-46b4-af40-bf86141109b9)
+## 6. Sr creara el proyecto en Netbeans
+![image](https://github.com/user-attachments/assets/f83fa298-7ca6-4456-bf63-68296b412102)
 
 
 
